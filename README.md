@@ -1,6 +1,6 @@
 # narasimha — Intelligence Dashboard. Real-time global intelligence dashboard
 
-Intelligence Dashboard. Real-time global intelligence dashboard. narasimha gives you a focused, inspectable implementation of that idea.
+Intelligence Dashboard. Real-time global intelligence dashboard.
 
 ## Why narasimha
 
